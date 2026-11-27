@@ -64,6 +64,6 @@ This project analyzes customer shopping behavior to uncover purchasing patterns,
 4. Open the `.pbix` file in Power BI Desktop to explore the dashboard.
 
 ## Author
-**Nitin Singh**
+**Ayush Kumar**
 - Final Year EIE Student, NIT Silchar
-- Interested in Data Analytics, SQL, Power BI, and Full-Stack Development.
+- Interested in Data Analytics, SQL.
